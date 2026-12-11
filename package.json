@@ -12,7 +12,7 @@
     "test:live": "node tests/gundam.mjs"
   },
   "dependencies": {
-    "playwright": "1.62.1"
+    "playwright": "1.65.2"
   },
   "engines": {
     "node": ">=22"

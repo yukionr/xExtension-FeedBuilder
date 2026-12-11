@@ -1,7 +1,7 @@
 # FreshRSS Feed Builder
 
-Feed Builder helps you subscribe to public web pages in FreshRSS **1.29.1 and
-1.30.4**. It discovers RSS and Atom feeds or builds XPath rules from elements you
+Feed Builder helps you subscribe to public web pages in FreshRSS **1.29.1,
+1.30.4, and 1.31.0**. It discovers RSS and Atom feeds or builds XPath rules from elements you
 select on a page. An internal Playwright/Chromium service renders pages that
 need JavaScript.
 

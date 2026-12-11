@@ -1,4 +1,4 @@
-FROM alpine:3.22.1@sha256:eafc1edb577d2e9b458664a15f23ea1c370214193226069eb22921169fc7e43f
+FROM alpine:3.22.8@sha256:9db2934886712d877c932e07249c75a59e6ca27adfbccc05261987a17bef2d63
 COPY xExtension-FeedBuilder /bundle
 ARG SOURCE_REVISION
 RUN test -n "$SOURCE_REVISION" && printf '%s\n' "$SOURCE_REVISION" > /bundle/.source-commit
